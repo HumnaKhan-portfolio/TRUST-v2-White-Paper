@@ -6,7 +6,7 @@ This repository provides access to the full technical research white paper for *
 
 ## White Paper (PDF)
 The full 50+ page document is available here:  
-👉 **[Download the TRUST v2 White Paper](https://drive.google.com/file/d/1boOizUxAodWAiE78RJhSTJSjUsacOZ7t/view?usp=drive_link)**
+**[Download the TRUST v2 White Paper](https://drive.google.com/file/d/1boOizUxAodWAiE78RJhSTJSjUsacOZ7t/view?usp=drive_link)**
 
 ## Contents
 - Full technical research paper (PDF)
