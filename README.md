@@ -13,10 +13,5 @@ The full 50+ page document is available here:
 - Document control, methodology, architecture, prototype design, evaluation results
 - Operational‑evidence validation framework and MITRE ATT&CK for ICS mapping
 
-## Citation
-If referencing this work, please cite the white paper directly:
-
-**TRUST v2 - Legacy Infrastructure Baseline Validation (2026). University of Technology Sydney, Cybersecurity Challenge Studio.**
-
 ## Contact
 For academic insights or professional enquiries, please reach out via LinkedIn or email *humnakhan.cyber@gmail.com*.
