@@ -15,3 +15,6 @@ The full 50+ page document is available here:
 
 ## Contact
 For academic insights or professional enquiries, please reach out via LinkedIn or email *humnakhan.cyber@gmail.com*.
+
+
+*© 2026 Humna Khan. All rights reserved.*
